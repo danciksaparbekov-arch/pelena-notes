@@ -112,6 +112,8 @@ main>section>h2+p,.lead{color:var(--soft);max-width:62ch;margin-top:12px;font-si
 .legend button[aria-pressed=true]{background:var(--sheet);border-color:var(--brass);box-shadow:inset 0 -3px 0 var(--brass)}
 .legend .st{font-size:.98rem}
 .hint{color:var(--soft);font-size:.95rem;margin-top:10px;max-width:62ch}
+dl.next{margin-top:30px;max-width:74ch;border-top:1px solid var(--line);padding-top:18px}
+dl.next dt{color:var(--brass)}
 .found{margin-top:26px;padding:14px 18px;background:var(--sheet);border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
 .found button{background:none;border:0;padding:6px 0;color:var(--brass);text-decoration:underline;text-underline-offset:.18em}
 
@@ -283,6 +285,7 @@ dialog::backdrop{background:#0b141a}
 <p class="what">«Пелена» — режим для небольшой компании и одного ведущего. Острова парят в небе, а под ними живой туман: он поднимается, ранит и прячет в себе чудовищ. Игроки строят колонии и корабли и уходят всё дальше, а ты решаешь, когда поднять туман, какую землю открыть и кто придёт ночью.</p>
 <div class="legend" role="group" aria-label="Показать по состоянию"><button type="button" data-f="all" aria-pressed="true">Показать всё</button><button type="button" data-f="live" aria-pressed="false">На сервере</button><button type="button" data-f="next" aria-pressed="false">В выпуске 0.12.0</button><button type="button" data-f="wip" aria-pressed="false">Делается</button></div>
 <p class="hint x">Такая пометка стоит у каждой вещи. Нажми на неё здесь, и останется только нужное.</p>
+<dl class="next x"><div><dt>Следующий выпуск, 0.12.0</dt><dd>Лазурный океан, Бездна с костюмами и жителями, Ледяной лабиринт, чертежи и девять кораблей, таран, вера колоний.</dd></div><div><dt>После него</dt><dd>Казино «Последний якорь», лифт-колокол, реликвии богов.</dd></div></dl>
 <div class="found" id="found" role="status" hidden><span id="ft"></span><button type="button" id="fr">Показать всю книгу</button></div>
 </section>
 <section id="vecher"><h2>Вечер по шагам</h2><p class="x">Хватает десяти минут до начала и пяти после.</p><div class="eve"><div class="grp"><h3>До игры</h3><ol class="steps"><li class="it" data-s="core">Открой <kbd>F7</kbd>, вкладка «Обзор». В блоке «Требует внимания» видно, что ждёт решения.</li><li class="it" data-s="core">Загляни в <span class="p">Мир<i>›</i>Правила</span>: строгость смерти и не осталась ли включённой <span class="b">«Пауза мира»</span>.</li><li class="it" data-s="core">Выбери одно главное событие: новая земля, чудовище, бой на арене или сброс груза. Одного хватит на вечер.</li><li class="it" data-s="core">Открываешь землю? Построй её заранее, чтобы никто не ждал.</li><li class="it" data-s="core">Собери колесо: щёлкни правой кнопкой по нужной кнопке в F7, и она появится на колесе <kbd>Ё</kbd>.</li></ol></div><div class="grp"><h3>Во время</h3><ol class="steps"><li class="it" data-s="core">Первые полчаса дай людям заняться своим: колония, рынок, заказы.</li><li class="it" data-s="core">Предупреди туманом. В <span class="p">Мир<i>›</i>Пелена и погода</span> подними границу кнопкой <span class="b">«Плавно к границе»</span>. Красный <span class="b">«Шторм Пелены»</span> на «Обзоре» поднимает её на 30 блоков на три минуты.</li><li class="it" data-s="core">Запусти главное событие. Скажи голосом пару слов до него, не после.</li><li class="it" data-s="core">Держи колесо под рукой: перенести к себе, вылечить, дыра в тумане.</li><li class="it" data-s="core">Устали или спорят? <span class="b">«Пауза мира»</span>, чай, потом дальше.</li></ol></div><div class="grp"><h3>После</h3><ol class="steps"><li class="it" data-s="core"><span class="p">Инструменты<i>›</i>Ивенты</span>: <span class="b">«Остановить все ивенты»</span>, убери чудовищ.</li><li class="it" data-s="core"><span class="p">Колонии<i>›</i>Решения</span>: закрой итоги набегов и вручи достижения.</li><li class="it" data-s="core">Раздай награды: <kbd>F8</kbd>, а кроны за дуэль в <span class="b">«Счета игроков»</span>.</li><li class="it" data-s="core">Кто-то остаётся достраивать? Включи <span class="b">«Без наказаний до утра»</span>.</li></ol></div></div></section>
@@ -417,7 +420,7 @@ dialog::backdrop{background:#0b141a}
 <figure data-slot="b07_bezdna_prichal" hidden><button type="button" aria-label="Увеличить: Причал у входа в Бездну"><img loading="lazy" decoding="async" width="1600" height="900" alt="Причал у входа в Бездну"></button><figcaption>Причал у входа в Бездну</figcaption></figure>
 </div>
 </article></div></section>
-<section id="mekhaniki"><h2>Механики</h2><p class="x">Что это даёт игрокам и что делаешь ты.</p><div class="jump x"><a href="#m0">Туман и мир</a><a href="#m1">Город и деньги</a><a href="#m2">Колонии</a><a href="#m3">Корабли и небо</a><a href="#m4">Рыбалка и охота</a><a href="#m5">Бездна</a><a href="#m6">Игроки и события</a></div>
+<section id="mekhaniki"><h2>Механики</h2><p class="x">Что это даёт игрокам и что делаешь ты.</p><div class="jump x"><a href="#m0">Туман и мир</a><a href="#m1">Город и деньги</a><a href="#m2">Казино «Последний якорь»</a><a href="#m3">Колонии</a><a href="#m4">Корабли и небо</a><a href="#m5">Рыбалка и охота</a><a href="#m6">Бездна</a><a href="#m7">Игроки и события</a></div>
 <div class="grp" id="m0"><h3 class="sub">Туман и мир</h3><article class="it mech" data-s="core">
 <div class="tx"><div class="head"><h3>Пелена</h3></div>
 <p>Живой туман под островами. Ниже его границы игрок заражается, чем глубже, тем быстрее, и начинает терять здоровье. Спасают маска с фильтром, башни-рассеиватели, купол колонии.</p>
@@ -492,14 +495,38 @@ dialog::backdrop{background:#0b141a}
 <p>Город сам предлагает решения и сцены на площади. Для нарушителей есть тюрьма.</p>
 <p class="do"><b>Ведущему:</b> Всё в <span class="p">Порт<i>›</i>Город</span>. Тему голосования и встречу можно выбрать самому.</p></div>
 
+</article></div>
+<div class="grp" id="m2"><h3 class="sub">Казино «Последний якорь»</h3><article class="it mech none" data-s="casino">
+<div class="tx"><div class="head"><h3>Столы</h3></div>
+<p>Погреб под таверной, открыт по вечерам. Двенадцать игр: дурак, покер, кости, орлянка, рулетка, двадцать одно, напёрстки, крабьи бега, автомат, «Погружение», лотерея города, ставки на регату и дуэли. Играют только на кроны. Кому-то повезёт, но в среднем казино всегда в плюсе.</p>
+<p class="do"><b>Ведущему:</b> Всё в <span class="p">Порт<i>›</i>Город</span>, пять секций «Казино». Поставь дом: <span class="b">«Погреб: показать место»</span>, потом <span class="b">«Погреб: построить»</span>. Нужна тишина? <span class="b">«Остановить все партии»</span>.</p></div>
+
 </article>
 <article class="it mech none" data-s="casino">
-<div class="tx"><div class="head"><h3>Казино «Последний якорь»</h3></div>
-<p>Подвал под таверной: дурак, кости, рулетка, крабьи бега и другое. Играют только на кроны, и казино в среднем всегда в плюсе. Есть ночной стол и долговая книга.</p>
-<p class="do"><b>Ведущему:</b> Ты задашь крупье фразы и характер, сможешь говорить за него сам.</p></div>
+<div class="tx"><div class="head"><h3>Крупье</h3></div>
+<p>Встречает гостей, шутит, сочувствует и пускает слухи.</p>
+<p class="do"><b>Ведущему:</b> В секции «Казино: крупье» выбери характер, добавь свои фразы и слухи. <span class="b">«Живой голос»</span>: напиши строку, и он скажет её сразу.</p></div>
+
+</article>
+<article class="it mech none" data-s="casino">
+<div class="tx"><div class="head"><h3>Долговая книга</h3></div>
+<p>Проигрался? Касса даст в долг, но только тому, кто уже сыграл на 30 крон. Вернуть надо за три вечера и чуть больше, чем взял. Не вернул: треть заработка уходит в долг, а имя пишут мелом на доске.</p>
+<p class="do"><b>Ведущему:</b> Размер, срок и надбавка в секции «Казино: ставки и доли». Там же <span class="b">«Простить долг»</span>.</p></div>
+
+</article>
+<article class="it mech none" data-s="casino">
+<div class="tx"><div class="head"><h3>Ночной стол и «Сон»</h3></div>
+<p>Лампа синеет, и напротив садится Гость в маске. Ставят не кроны, а тишину, имя, огонёк или сон. Кто проиграл сон, окажется один в пустом туманном порту и будет искать свою свечу. Вещи и жизнь там не теряют.</p>
+<p class="do"><b>Ведущему:</b> <span class="b">«Позвать Гостя сейчас»</span> хорошо в тихий вечер. Кому-то не по себе? <span class="b">«Разбудить всех»</span> или <span class="b">«Снять последствия»</span>.</p></div>
+
+</article>
+<article class="it mech none" data-s="casino">
+<div class="tx"><div class="head"><h3>Казино игрока</h3></div>
+<p>Игрок может поставить свои столы и держать свою кассу. Город берёт долю с прибыли.</p>
+<p class="do"><b>Ведущему:</b> Включается и выключается тумблером <span class="b">«Казино игроков»</span>.</p></div>
 
 </article></div>
-<div class="grp" id="m2"><h3 class="sub">Колонии</h3><article class="it mech" data-s="core">
+<div class="grp" id="m3"><h3 class="sub">Колонии</h3><article class="it mech" data-s="core">
 <div class="tx"><div class="head"><h3>Колония и купол</h3></div>
 <p>Игроки ставят ратушу, жители строят дома и работают. Купол держит туман снаружи и топлива не просит.</p>
 <p class="do"><b>Ведущему:</b> Все колонии видны в <span class="p">Колонии<i>›</i>Колонии</span>. Там же чинится купол и стены, выдаётся ратуша.</p></div>
@@ -539,11 +566,11 @@ dialog::backdrop{background:#0b141a}
 </article>
 <article class="it mech none" data-s="relics">
 <div class="tx"><div class="head"><h3>Реликвии богов и видения</h3></div>
-<p>Шесть реликвий, святые места, видения со стражем, паломничество. Реликвию могут украсть в набеге.</p>
-<p class="do"><b>Ведущему:</b> Кому и когда явится видение, решишь ты.</p></div>
+<p>У каждого бога своя реликвия. Когда у колонии появляется покровитель, ей приходит видение: след, место и страж. Победили стража, принесли реликвию к Светочу, и открываются сильные обряды. Ещё есть святые места, где зажигают святыни.</p>
+<p class="do"><b>Ведущему:</b> <span class="p">Мир<i>›</i>Настройки<i>›</i>Реликвии</span>: <span class="b">«Видение сейчас»</span>, выбор стража, <span class="b">«Реликвия: выдать»</span> и <span class="b">«Реликвия: вернуть»</span>. Кража реликвий в набеге сначала выключена, включи её, если компания готова.</p></div>
 
 </article></div>
-<div class="grp" id="m3"><h3 class="sub">Корабли и небо</h3><article class="it mech none" data-s="core">
+<div class="grp" id="m4"><h3 class="sub">Корабли и небо</h3><article class="it mech none" data-s="core">
 <div class="tx"><div class="head"><h3>Корабли и топливо</h3></div>
 <p>Корабль из любых блоков: горелка греет, левитит держит вес. Топливо лежит в сундуке, бочке или баке рядом с горелкой. Стопки угля среднему кораблю хватает минут на двадцать пять. Кончилось? Он плавно опускается.</p>
 <p class="do"><b>Ведущему:</b> Пока хозяина нет в игре, топливо не тратится. Расход и подъёмная сила в <span class="p">Мир<i>›</i>Настройки<i>›</i>Корабли и топливо</span>.</p></div>
@@ -593,7 +620,7 @@ dialog::backdrop{background:#0b141a}
 <figure data-slot="a26_skamya_rynda" hidden><button type="button" aria-label="Увеличить: Скамья и рында на палубе"><img loading="lazy" decoding="async" width="1600" height="900" alt="Скамья и рында на палубе"></button><figcaption>Скамья и рында на палубе</figcaption></figure>
 </div>
 </article></div>
-<div class="grp" id="m4"><h3 class="sub">Рыбалка и охота</h3><article class="it mech" data-s="core">
+<div class="grp" id="m5"><h3 class="sub">Рыбалка и охота</h3><article class="it mech" data-s="core">
 <div class="tx"><div class="head"><h3>Рыбалка в тумане</h3></div>
 <p>Удочку забрасывают с края острова прямо в Пелену. Сорок видов, книга улова, своё дерево умений. Иногда клюёт не рыба: поплавок темнеет, леска становится лиловой. Тогда не тяни.</p>
 <p class="do"><b>Ведущему:</b> <span class="p">Мир<i>›</i>Настройки<i>›</i>Рыбалка</span>. <span class="b">«Ночь большого клёва»</span> хороша для тихого вечера. <span class="b">«Подложить вещь из руки»</span> спрячет сюрприз в улов.</p></div>
@@ -610,7 +637,7 @@ dialog::backdrop{background:#0b141a}
 <figure><button type="button" aria-label="Увеличить: Вожак бочечников ночью у кромки"><img src="img/guide/hunt-night.webp" width="768" height="422" loading="lazy" decoding="async" alt="Вожак бочечников ночью у кромки"></button><figcaption>Вожак бочечников ночью у кромки</figcaption></figure>
 </div>
 </article></div>
-<div class="grp" id="m5"><h3 class="sub">Бездна</h3><article class="it mech" data-s="abyss">
+<div class="grp" id="m6"><h3 class="sub">Бездна</h3><article class="it mech" data-s="abyss">
 <div class="tx"><div class="head"><h3>Давление и воздух</h3></div>
 <p>Чем глубже, тем сильнее давит вода. На полосе есть метка: пока стрелка до неё не дошла, всё хорошо. Воздух тратится быстрее. Если резко всплыть, станет плохо.</p>
 <p class="do"><b>Ведущему:</b> Слишком трудно? Убавь <span class="b">«Сила давления, ×»</span> в <span class="p">Мир<i>›</i>Настройки<i>›</i>Давление: мир</span>.</p></div>
@@ -634,11 +661,11 @@ dialog::backdrop{background:#0b141a}
 </article>
 <article class="it mech none" data-s="lift">
 <div class="tx"><div class="head"><h3>Лифт-колокол</h3></div>
-<p>Медная кабина на четверых и немного груза. Ходит между берегом и лагерем в Сумраке примерно за минуту. Команда строит его сама.</p>
-<p class="do"><b>Ведущему:</b> Будет кнопка, чтобы сразу считать лифт построенным.</p></div>
+<p>Медная кабина на тросе, на четверых и немного груза, внутри сухо. Ходит между берегом и лагерем в Сумраке. Игроки могут натянуть свой трос сами.</p>
+<p class="do"><b>Ведущему:</b> <span class="p">Мир<i>›</i>Настройки<i>›</i>Лифт-колокол</span>. Не хотят строить? <span class="b">«Построить готовую линию»</span>. Застряли? <span class="b">«Вернуть кабину наверх»</span>.</p></div>
 
 </article></div>
-<div class="grp" id="m6"><h3 class="sub">Игроки и события</h3><article class="it mech" data-s="core">
+<div class="grp" id="m7"><h3 class="sub">Игроки и события</h3><article class="it mech" data-s="core">
 <div class="tx"><div class="head"><h3>Умения, искры, артефакты</h3></div>
 <p>За подвиги дают искры и умения. Артефакты больших боссов лежат в хранилище, их вручаешь ты.</p>
 <p class="do"><b>Ведущему:</b> Умения: <span class="p">Игроки<i>›</i>Умения</span>. Артефакты: <span class="p">Инструменты<i>›</i>Артефакты</span> или <kbd>F8</kbd>.</p></div>
