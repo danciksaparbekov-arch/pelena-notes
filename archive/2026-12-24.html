@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пелена — итог ночи 24.12</title>
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--card:#141b24;--ink:#e6e9ee;--mute:#9aa6b4;--acc:#e3b45a;--ok:#7cc49a;--line:#222c38}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "PT Sans",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:920px;margin:0 auto;padding:28px 16px 48px}
+h1,h2{font-family:Philosopher,Georgia,serif;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,48px)}
+h2{font-size:clamp(24px,4vw,32px);margin-top:36px}
+.lead{color:var(--mute);margin:0 0 20px;max-width:62ch}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.links a{display:flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;background:var(--acc);color:#1a1205;font-weight:700;text-decoration:none}
+.links a.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 12px}
+.c h3{margin:0 0 6px;font-size:19px}
+.c p{margin:0;color:var(--mute)}
+.st{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;margin-bottom:8px}
+.ok{background:rgba(124,196,154,.15);color:var(--ok)}
+.wait{background:rgba(227,180,90,.15);color:var(--acc)}
+ul,ol{padding-left:22px;margin:0 0 12px}
+li{margin:5px 0}
+b{color:var(--acc)}
+.q li{margin:10px 0}
+.ships{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin:12px 0}
+figure{margin:0;background:#0a0e13;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;height:220px;object-fit:contain;image-rendering:pixelated;background:#0a0e13}
+figcaption{padding:8px 12px;color:var(--mute);font-size:15px}
+footer{margin-top:40px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<p style="max-width:70ch;margin:0 auto;padding:14px 20px"><a href="../">К книге ведущего</a>. Ниже старая страница от 24 декабря, для истории.</p>
+<div class="w">
+<h1>Пелена: итог ночи на 24 декабря</h1>
+<p class="lead">Коротко: пак 0.10.0 уже на сервере, сага обнулена. Ещё семь вещей готовы и проверены, но на сервер не ставились, ждут твоего «да». Снизу четыре вопроса к тебе.</p>
+<div class="links"><a href="../gallery/">Картинки</a><a href="../briefs/">Брифы для дизайнера</a></div>
+
+<h2>Уже на сервере — пак 0.11.0</h2>
+<div class="c"><span class="st ok">Работает</span>
+<ul>
+<li><b>Обелиск</b> стоит на X −43, Z 358 и защищён от поломки.</li>
+<li><b>Рыбалка в пустоте</b> с деревом «Рыбак», <b>стены колоний</b>, <b>достижения</b> (клавиша O), <b>существа тумана</b>, рост цен в городе, новое ядро.</li>
+<li><b>Сага</b> обнулена: Рок 10, все 25 земель спокойны. Пока на сервере никого нет, она стоит на паузе. Ведущий не считается.</li>
+<li><b>С 24.12, 13:00 (0.11.0):</b> секретарь колонии, десантные скамьи, бочечник с новой моделью, пузырница и огнёвки.</li><li>Сервер запустился за 24 секунды, лагов нет. Бэкапы до выпуска есть, всё откатывается.</li>
+</ul>
+<p><b>Друзьям:</b> закрыть игру и нажать «Играть». Если пишет «моды не совпадают» — ещё раз закрыть и «Играть».</p>
+<p style="margin-top:8px"><b>В игре никто не проверял:</b> вход, F7, луч обелиска, книгу улова, панель достижений. Посмотри это первым, когда зайдёшь.</p>
+</div>
+
+<h2>Готово, но не на сервере</h2>
+<p class="lead">Каждое проверено на тестовом сервере. Само окно игры (клиент) нигде не открывали.</p>
+
+<div class="c"><span class="st wait">Ждёт «да»</span><h3>Корабли по чертежам</h3>
+<p>Все три корабля пушка строит целиком, потом их собирают рычагом, и они взлетают. Чертежи стоят 300 / 800 / 1500 крон, ведущий меняет цену в F7. Стол для чертежей и значки теперь от дизайнера.</p>
+<div class="ships">
+<figure><img src="../img/ship_starter_iso.png" alt="Стартовый корабль"><figcaption>Стартовый — 300 блоков, строится ~3 мин</figcaption></figure>
+<figure><img src="../img/ship_drill_iso.png" alt="Буровое судно"><figcaption>Буровое судно — 422 блока, 2 бура на носу, ~4 мин</figcaption></figure>
+<figure><img src="../img/ship_landing_iso.png" alt="Десантный корабль"><figcaption>Десантный — 674 блока, 8 мест, ~6 мин</figcaption></figure>
+</div>
+<p>Не проверено: ломает ли бур блоки, пока корабль летит. Места на десантном пока простые сиденья, скамьи поставлю потом.</p>
+</div>
+
+<div class="c"><span class="st wait">Ждёт «да»</span><h3>Снаряжение Бездны, первая волна</h3>
+<p>12 комплектов: шесть веток по два уровня. Приём на Z, 8 украшений, модули. Все 115 рисунков дизайнера подключены. Течений и мути ещё нет, поэтому часть украшений пока работает только как описание.</p></div>
+
+<div class="c"><span class="st wait">Ждёт «да»</span><h3>Океан «Лазурный»</h3>
+<p>Примерно в 900 блоках к северу от города: 4 биома, около 20 островков, глубина до 32. Пока на островках нет деревьев, и в море ещё не стоит Пасть, вход в Бездну. Это доделаю перед выпуском.</p></div>
+
+<div class="c"><span class="st ok">На сервере с 24.12</span><h3>Десантные скамьи</h3>
+<p>Житель садится на скамью и не слетает в полёте. Лучники стреляют прямо с места. Звонишь в рынду у штурвала — все садятся, дудишь в дудку — все высаживаются.</p></div>
+
+<div class="c"><span class="st ok">На сервере с 24.12</span><h3>Секретарь колонии</h3>
+<p>Житель с поручениями приходит примерно раз в 40 минут, за вечер не больше трёх раз. 14 видов поручений, рисунки дизайнера стоят.</p></div>
+
+<div class="c"><span class="st wait">Ждёт «да»</span><h3>Существа: бочечник, полоз, килезуб, пузырница, огнёвки</h3>
+<p>Модели и анимации от дизайнера подключены, все проверки прошли. Как они выглядят и двигаются в самой игре, ещё не видел никто. Ниже бочечник, нарисованный программой вне игры. Лампы бочечника теперь видны сквозь туман слабее, чем тело. Это самое рискованное место, его надо проверить в игре.</p><figure style="margin-top:12px"><img src="../img/barreler_views.png" alt="Бочечник с шести сторон" style="height:auto;image-rendering:auto"><figcaption>Бочечник: спереди, сбоку, сзади, вожак с гребнем, ночью, в бою боком к цели</figcaption></figure><figure style="margin-top:12px"><img src="../img/kilezub_views.png" alt="Килезуб с четырёх сторон" style="height:auto;image-rendering:auto"><figcaption>Килезуб (24.12, днём): рядом серый человечек — это игрок для масштаба</figcaption></figure><figure style="margin-top:12px"><img src="../img/bubbler_views.png" alt="Пузырница" style="height:auto;image-rendering:auto"><figcaption>Пузырница — мирная медуза с горючим газом</figcaption></figure><figure style="margin-top:12px"><img src="../img/fireling_swarm.png" alt="Рой огнёвок ночью" style="height:auto;image-rendering:auto"><figcaption>Рой огнёвок ночью, каждая рыбка плывёт в своём ритме</figcaption></figure></div>
+
+<h2>Вопросы к тебе</h2>
+<div class="c"><ol class="q">
+<li><b>Ставить это всё на сервер?</b> Ставлю, когда на сервере никого нет, с бэкапом. Или сначала сам посмотришь в игре.</li>
+<li><b>Где будут чертежи в университете?</b> Я проверил оба варианта, работают оба:<br>а) отдельная ветка «Чертежи», как сейчас;<br>б) внутри обычных веток колонии: пушки в «Бой», корабли в «Технологии».</li>
+<li><b>Свечной полоз: когда он опасен?</b> Сейчас перед броском его свечи <i>разгораются</i>. Дизайнер сделал наоборот: перед броском свечи <i>гаснут</i>, тогда полоз страшнее в темноте. Какой вариант оставить?</li>
+<li><b>Почистить старые тестовые серверы на офисном ноуте?</b> Это копии для проверок, всего около 50 ГБ. Оставлю только нужные для текущих дел. Живой сервер и бэкапы не трогаю.</li>
+</ol></div>
+
+<h2>Что не вышло</h2>
+<div class="c"><p><b>Снимки из игры ночью не сделаны.</b> На твоём ноуте были открыты VS Code и Roblox, и памяти не хватило: свободно 4,5 ГБ, а нужно 8–9. Закрывать твои программы я не стал. Всё подготовлено: когда закроешь их и напишешь — запущу и сам посмотрю бочечника, полоза, снаряжение, окно университета и океан.</p></div>
+
+<footer>Страница собрана автоматически 24.12.2026. Тут нет паролей и адреса сервера.</footer>
+</div>
+</body>
+</html>
